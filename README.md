@@ -1,6 +1,6 @@
-# ⚡ AI-Powered Energy Consumption Forecasting
+#  AI-Powered Energy Consumption Forecasting
 
-## 📌 Overview
+##  Overview
 The AI-Powered Energy Consumption Forecasting project is a machine learning-based system designed to predict future energy consumption using historical data.  
 It helps in understanding usage patterns, reducing energy wastage, and improving smart energy management systems.
 
@@ -8,7 +8,7 @@ This project uses machine learning techniques in Python to analyze past energy u
 
 ---
 
-## 🚀 Features
+##  Features
 - Predicts future energy consumption using historical data  
 - Visualizes energy usage trends and patterns  
 - Machine learning-based forecasting model  
@@ -18,7 +18,7 @@ This project uses machine learning techniques in Python to analyze past energy u
 
 ---
 
-## 🧠 Tech Stack
+##  Tech Stack
 
 | Tool | Purpose |
 |------|---------|
@@ -34,7 +34,7 @@ This project uses machine learning techniques in Python to analyze past energy u
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 ```
 AI-Energy-Forecasting/
 │
@@ -68,7 +68,7 @@ AI-Energy-Forecasting/
 
 ---
 
-## ⚙️ Installation & Setup
+##  Installation & Setup
 
 ### 1. Clone the repository
 
@@ -90,7 +90,7 @@ python app/app.py
 
 ---
 
-## 📊 How It Works
+##  How It Works
 1. Load historical energy consumption data  
 2. Clean and preprocess the dataset  
 3. Train a machine learning model  
@@ -100,14 +100,14 @@ python app/app.py
 
 ---
 
-## 📈 Results
+##  Results
 - Accurate prediction of energy consumption trends  
 - Better understanding of usage patterns  
 - Useful insights for energy optimization  
 
 ---
 
-## 🔮 Future Improvements
+##  Future Improvements
 - Real-time energy prediction system  
 - IoT integration with smart meters  
 - Deep learning (LSTM-based forecasting)  
@@ -115,7 +115,7 @@ python app/app.py
 
 ---
 
-## 📸 Screenshots
+##  Screenshots
 
 ![Dashboard](images/dashboard.jpeg)
 ---
@@ -136,7 +136,7 @@ python app/app.py
 
 ---
 
-👨‍💻 Author
+ Author
 
 Sakshi Ramakabal Maurya B.Tech in Information Technology at K.j. Somaiya institute of technology
 
